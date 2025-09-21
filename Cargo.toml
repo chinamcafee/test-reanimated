@@ -1,0 +1,19 @@
+[workspace]
+members = [
+    "ios",
+]
+
+[package]
+name = "test-reanimated"
+version = "0.1.0"
+edition = "2021"
+
+
+[dependencies]
+# Add your Rust dependencies here if needed
+
+[target.'cfg(target_os = "ios")'.dependencies]
+# iOS-specific dependencies
+
+[target.'cfg(target_os = "android")'.dependencies]
+# Android-specific dependencies
